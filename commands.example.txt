@@ -1,0 +1,17 @@
+# Each block starts with "ssh <ip>" or "telnet <ip>", followed by one or
+# more ping commands, and ends with "exit". Add as many blocks as you need.
+
+ssh 192.0.2.1
+ping 8.8.8.8
+ping 1.1.1.1
+ping google.com
+exit
+
+ssh 192.0.2.2
+ping 8.8.8.8
+ping 9.9.9.9
+exit
+
+telnet 192.0.2.3
+ping 1.1.1.1
+exit

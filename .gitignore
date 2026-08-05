@@ -1,0 +1,13 @@
+# Real infrastructure config — never commit
+config.py
+commands.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS/editor cruft
+.DS_Store
+.vscode/
